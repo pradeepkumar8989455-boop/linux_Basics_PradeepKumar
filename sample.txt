@@ -1,0 +1,11 @@
+--2026-11-30 06:45:52--  https://example.com/
+Resolving example.com (example.com)... 104.20.23.154, 172.66.147.243, 2606:4700:90c5:72db:f239:89f:ef6b:ff98
+Connecting to example.com (example.com)|104.20.23.154|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘index.html’
+
+     0K                                                        2.95M=0s
+
+2026-11-30 06:45:52 (2.95 MB/s) - ‘index.html’ saved [577]
+
